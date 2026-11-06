@@ -115,12 +115,17 @@
   <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,redis,js,ts,vue,react,git&amp;perline=5" alt="Java、Spring、MySQL、PostgreSQL、Redis、JavaScript、TypeScript、Vue、React、Git" />
 </p>
 
-| 方向 | 项目中的实践 |
-| :--- | :--- |
-| **后端与数据** | 业务接口、身份认证、缓存与并发控制、分片路由、异步消息处理 |
-| **AI 应用** | RAG 知识入库与检索、Agent 执行、MCP 工具协同、SSE 流式交互 |
-| **前端与交互** | Vue / React 管理端、页面交互、数据展示、前后端接口联调 |
-| **协作与验证** | Git 版本协作、项目构建、Apifox 接口测试、AI 辅助开发与结果验证 |
+<table align="center">
+  <thead>
+    <tr><th align="left">方向</th><th align="left">项目中的实践</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><b>后端与数据</b></td><td>业务接口、身份认证、缓存与并发控制、分片路由、异步消息处理</td></tr>
+    <tr><td><b>AI 应用</b></td><td>RAG 知识入库与检索、Agent 执行、MCP 工具协同、SSE 流式交互</td></tr>
+    <tr><td><b>前端与交互</b></td><td>Vue / React 管理端、页面交互、数据展示、前后端接口联调</td></tr>
+    <tr><td><b>协作与验证</b></td><td>Git 版本协作、项目构建、Apifox 接口测试、AI 辅助开发与结果验证</td></tr>
+  </tbody>
+</table>
 
 ---
 
