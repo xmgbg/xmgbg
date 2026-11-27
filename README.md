@@ -5,7 +5,7 @@
 <h1 align="center">小马鸽 • XMGBG</h1>
 
 <p align="center">
-  <b>Java 全栈 · AI 应用</b>
+  <b>全栈开发 · AI 应用</b>
 </p>
 
 <p align="center">
