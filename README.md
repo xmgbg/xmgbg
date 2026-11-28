@@ -31,12 +31,25 @@
 
 ## 精选项目 · Selected Projects
 
-### [LinkFlow · 短链接](https://github.com/xmgbg/ShortLink)
-
-批量创建短链，按分组管理推广链接，在访问看板查看流量趋势、设备分布和热门短链。
-
-<p align="center"><img src="./xmgbg-readme-assets/linkflow/preview.svg" width="100%" alt="LinkFlow 项目预览，依次展示短链管理与访问看板" /></p>
-<p align="center"><a href="./xmgbg-readme-assets/linkflow/management.png">短链管理原图</a> · <a href="./xmgbg-readme-assets/linkflow/dashboard.png">访问看板原图</a> · <a href="https://github.com/xmgbg/ShortLink">项目仓库 ↗</a></p>
+<table>
+<tr>
+<td width="18%" align="center" valign="middle">
+  <a href="https://github.com/xmgbg/ShortLink"><img src="./xmgbg-readme-assets/linkflow/logo.png" width="110" alt="LinkFlow 标志" /></a>
+</td>
+<td valign="middle">
+  <h3><a href="https://github.com/xmgbg/ShortLink">LinkFlow · 短链接管理与访问分析</a></h3>
+  <p>为不同推广渠道批量生成短链接，按分组查看访问趋势、设备分布和热门链接。</p>
+  <p>跳转请求优先从 Redis 缓存读取目标地址，访问事件由 Redis Stream 异步写入统计库。短链按分组分表存储，跳转时通过路由表定位。</p>
+  <p><code>Spring Boot</code> <code>Vue 3</code> <code>Redis Stream</code> <code>ShardingSphere</code></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+  <img src="./xmgbg-readme-assets/linkflow/preview.svg" width="100%" alt="LinkFlow 短链管理与访问看板轮播" />
+  <p><a href="./xmgbg-readme-assets/linkflow/management.png">短链管理原图</a> · <a href="./xmgbg-readme-assets/linkflow/dashboard.png">访问看板原图</a></p>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
