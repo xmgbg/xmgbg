@@ -39,8 +39,8 @@
 <td valign="middle">
   <h3><a href="https://github.com/xmgbg/ShortLink">LinkFlow · 短链接管理与访问分析</a></h3>
   <p>为不同推广渠道批量生成短链接，按分组查看访问趋势、设备分布和热门链接。</p>
-  <p>跳转请求优先从 Redis 缓存读取目标地址，访问事件由 Redis Stream 异步写入统计库。短链按分组分表存储，跳转时通过路由表定位。</p>
-  <p><code>Spring Boot</code> <code>Vue 3</code> <code>Redis Stream</code> <code>ShardingSphere</code></p>
+  <p>跳转请求优先从 Redis 缓存读取目标地址，访问事件异步写入统计库。短链按分组分表存储，跳转时通过路由表定位。</p>
+  <p><code>Spring Boot</code> <code>Vue 3</code> <code>RocketMQ</code> <code>ShardingSphere</code> <code>MySQL</code> <code>Redis</code></p>
 </td>
 </tr>
 <tr>
