@@ -15,7 +15,6 @@
 
 <p align="center">
   <a href="#selected-projects">精选项目</a> ·
-  <a href="#toolbox">技术工具箱</a> ·
   <a href="https://github.com/xmgbg?tab=repositories">全部仓库 ↗</a>
 </p>
 
@@ -32,20 +31,16 @@
 
 ## 精选项目 · Selected Projects
 
+### [LinkFlow · 短链接](https://github.com/xmgbg/ShortLink)
+
+批量创建短链，按分组管理推广链接，在访问看板查看流量趋势、设备分布和热门短链。
+
+<p align="center"><img src="./xmgbg-readme-assets/linkflow/preview.svg" width="100%" alt="LinkFlow 项目预览，依次展示短链管理与访问看板" /></p>
+<p align="center"><a href="./xmgbg-readme-assets/linkflow/management.png">短链管理原图</a> · <a href="./xmgbg-readme-assets/linkflow/dashboard.png">访问看板原图</a> · <a href="https://github.com/xmgbg/ShortLink">项目仓库 ↗</a></p>
+
 <table>
 <tr>
-<td width="50%" valign="top">
-<p align="center">
-<a href="https://github.com/xmgbg/ShortLink"><img src="https://raw.githubusercontent.com/xmgbg/ShortLink/main/docs/assets/shortlink-logo-tech.png" height="120" alt="ShortLink 项目 Logo" /></a>
-</p>
-<h3 align="center">ShortLink · 短链接</h3>
-<p align="center"><b>让分享更轻便，让访问可追踪。</b></p>
-<p>面向内容分享与推广的短链接管理系统，串联短链生成、分组管理、快速跳转与访问分析。</p>
-<p><b>技术亮点：</b>缓存穿透与击穿防护、分片路由、异步访问统计，以及可视化管理控制台。</p>
-<p><code>Java</code> <code>Spring Boot</code> <code>Vue 3</code><br /><code>Redis Stream</code> <code>ShardingSphere</code></p>
-<p><a href="https://github.com/xmgbg/ShortLink"><b>查看项目 →</b></a></p>
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 <p align="center">
 <a href="https://github.com/xmgbg/RoboAdvisor"><img src="https://raw.githubusercontent.com/xmgbg/RoboAdvisor/main/assets/robo-advisor/logo.png" height="120" alt="智机顾问项目 Logo" /></a>
 </p>
@@ -105,26 +100,6 @@
 <p><a href="https://github.com/xmgbg/xiaoma-daily"><b>查看项目 →</b></a></p>
 </td>
 </tr>
-</table>
-
-<a id="toolbox"></a>
-
-## 技术工具箱 · Toolbox
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,redis,js,ts,vue,react,git&amp;perline=5" alt="Java、Spring、MySQL、PostgreSQL、Redis、JavaScript、TypeScript、Vue、React、Git" />
-</p>
-
-<table align="center">
-  <thead>
-    <tr><th align="left">方向</th><th align="left">项目中的实践</th></tr>
-  </thead>
-  <tbody>
-    <tr><td><b>后端与数据</b></td><td>业务接口、身份认证、缓存与并发控制、分片路由、异步消息处理</td></tr>
-    <tr><td><b>AI 应用</b></td><td>RAG 知识入库与检索、Agent 执行、MCP 工具协同、SSE 流式交互</td></tr>
-    <tr><td><b>前端与交互</b></td><td>Vue / React 管理端、页面交互、数据展示、前后端接口联调</td></tr>
-    <tr><td><b>协作与验证</b></td><td>Git 版本协作、项目构建、Apifox 接口测试、AI 辅助开发与结果验证</td></tr>
-  </tbody>
 </table>
 
 ---
