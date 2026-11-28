@@ -46,7 +46,6 @@
 <tr>
 <td colspan="2" align="center">
   <img src="./xmgbg-readme-assets/linkflow/preview.svg" width="100%" alt="LinkFlow 短链管理与访问看板轮播" />
-  <p><a href="./xmgbg-readme-assets/linkflow/management.png">短链管理原图</a> · <a href="./xmgbg-readme-assets/linkflow/dashboard.png">访问看板原图</a></p>
 </td>
 </tr>
 </table>
